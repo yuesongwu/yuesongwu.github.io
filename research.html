@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Research | Yuesong Wu</title><link rel="stylesheet" href="style.css"></head>
+<title>Research | Yuesong Wu</title><link rel="stylesheet" href="style.css"><style>
+main dl{display:grid;grid-template-columns:140px minmax(0,1fr);gap:18px 24px;margin:17px 0 24px}
+main dt{color:#626d74;font-size:16px}main dd{margin:0}main dd ul{margin:8px 0 0}main dd li:last-child{margin-bottom:0}
+.actions{row-gap:12px}.talks span{color:#626d74;font-size:16px;display:block}
+@media(max-width:900px){main dl{display:block}main dt{margin:24px 0 4px}}
+</style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header><nav aria-label="Main navigation"><a class="brand" href="index.html">Yuesong Wu</a><div><a href="index.html">Home</a><a href="biography.html">Biography</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="software.html">Software</a><a href="teaching.html">Teaching</a><a href="service.html">Service</a><a href="cv.html">CV</a></div></nav></header>
 <div class="wrap"><aside aria-label="Profile">
@@ -8,9 +13,39 @@
 <p>Ph.D. in Statistics<br>Department of Statistics<br>and Probability</p>
 <p>Michigan State University<br>East Lansing, Michigan</p></div>
 <ul><li><a href="https://scholar.google.com/citations?user=mlKXKXoAAAAJ&amp;hl=en"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9L12 4L22 9L12 14ZM6 11V17Q12 22 18 17V11M22 9V16"/></svg>Google Scholar</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Wu+Yuesong%5BAuthor%5D+AND+Michigan+State%5BAffiliation%5D"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5Q7 3 12 6Q17 3 22 5V19Q17 17 12 20Q7 17 2 19ZM12 6V20"/></svg>PubMed</a></li><li><a href="https://github.com/yuesongwu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 21V18Q8 16 10 16C2 15 3 9 5 7L5 3L9 5Q12 4 15 5L19 3L19 7C21 9 22 15 14 16Q16 16 16 18V21M8 19Q4 20 3 17"/></svg>GitHub</a></li><li><a href="https://orcid.org/0009-0000-5397-1167"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M8 10V16M8 7V7.2M11 8V16H13A4 4 0 0 0 13 8Z"/></svg>ORCID</a></li><li><a href="mailto:wuyueson@msu.edu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5H22V19H2ZM2 5L12 13L22 5"/></svg>Email</a></li><li><a href="CV.pdf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2H14L19 7V22H5ZM14 2V7H19M8 12H16M8 16H14"/></svg>Curriculum vitae (PDF)</a></li></ul></aside>
-<main id="main"><h1>Research</h1><p class="lead">How can a tissue sample tell us where cells are, how they change and which cells interact?</p>
-<h2>Gene expression across space and time</h2><p>A tissue sample captures a moment in time. Pseudotime orders cells along a possible path of biological change. With <a href="software.html">TESSA</a>, we look for genes whose expression varies both along that path and across the tissue.</p>
-<p>Different cell types can occupy different regions of a tissue. <a href="https://doi.org/10.1038/s41467-025-57117-w">STANCE</a> lets us ask whether gene expression still varies by location within a particular cell type.</p>
-<h2>Cell–cell communication</h2><p>When two cells are neighbors, what evidence supports a signaling interaction? Our <a href="https://doi.org/10.1093/bib/bbag477">review</a> examines assumptions behind statistical and computational methods for inferring communication. In ongoing work on cccMap, we study where ligand–receptor activity is associated with complex traits.</p>
-<h2>Pancreatic cancer and the immune microenvironment</h2><p>In our <a href="https://doi.org/10.1158/0008-5472.CAN-25-2748"><i>Cancer Research</i></a> study, we compared pancreatic tumors from Black and non-Black patients. We observed a higher proportion of intermediate tumor cells in samples from Black patients. We also found differences in how immune cells were organized around tumor cells.</p><p>Media coverage: <a href="https://www.wilx.com/2026/12/17/msu-henry-ford-health-study-finds-differences-pancreatic-tumor-samples-black-non-black-patients/">WILX News 10</a> · <a href="https://msutoday.msu.edu/news/2026/11/new-clues-reveal-biological-differences-in-pancreatic-cancer">MSUToday</a> · <a href="https://www.henryford.com/news/2026/11/pancreatic-cancer-research-reveals-clues-for-disparities">Henry Ford Health</a></p><h2>Presentations</h2><h3>Oral presentations</h3><p>ICSA Applied Statistics Symposium, Arlington, June 2026 · ENAR, Indianapolis, March 2026 · STATGEN, Minneapolis, May 2025 · MSU Statistics and Probability Student Seminar, March 2025</p><h3>Posters</h3><p>Cancer Biomarkers AI and Bioinformatics Workshop, Caltech, August 2024 · Dahshu Data Science Symposium, Michigan State University, May 2024</p></main></div>
+<main id="main"><h1>Research</h1>
+<p class="lead">I develop statistical methods for spatial transcriptomics to study how gene expression changes across tissues, how cells communicate and how tumors interact with their immune microenvironment.</p>
+<p class="actions"><a href="publications.html">Related publications</a><a href="software.html">Research software</a></p>
+<h2>Selected research experience</h2>
+<dl>
+<dt>September 2023 – December 2025</dt>
+<dd><strong>Graduate Research Assistant</strong><br>Michigan State University &amp; Henry Ford Health
+<ul><li>Advisors: Yuehua Cui and Nina G. Steele</li>
+<li>We mapped pancreatic tumor subtypes and immune cells in tissue samples from Black and non-Black patients. Our <a href="https://doi.org/10.1158/0008-5472.CAN-25-2748"><em>Cancer Research</em> study</a> found differences in the proportion of intermediate tumor cells and the spatial organization of immune cells.</li>
+<li>Media coverage: <a href="https://www.wilx.com/2026/12/17/msu-henry-ford-health-study-finds-differences-pancreatic-tumor-samples-black-non-black-patients/">WILX News 10</a> · <a href="https://msutoday.msu.edu/news/2026/11/new-clues-reveal-biological-differences-in-pancreatic-cancer">MSUToday</a> · <a href="https://www.henryford.com/news/2026/11/pancreatic-cancer-research-reveals-clues-for-disparities">Henry Ford Health</a></li></ul></dd>
+<dt>June–August 2025</dt>
+<dd><strong>Applied Machine Learning in Genomics Intern</strong><br>Informatics and Predictive Sciences, Bristol Myers Squibb
+<ul><li>I used spatial transcriptomics data to infer pseudotime, ordering cells along a possible path of pancreatic ductal adenocarcinoma progression.</li></ul></dd>
+<dt>January 2023 – June 2025</dt>
+<dd><strong>Graduate Research Assistant</strong><br>Michigan State University &amp; The University of Texas MD Anderson Cancer Center
+<ul><li>Advisors: Yuying Xie and Yu Leo Lei</li><li>My collaborative research in cancer immunology examined how tumors evade immune responses.</li></ul></dd>
+<dt>May–July 2024</dt>
+<dd><strong>Data Science Intern</strong><br>Research &amp; Development, Johnson &amp; Johnson Enterprise Innovation
+<ul><li>I developed a pipeline for analyzing spatial transcriptomics data from lung cancer samples.</li></ul></dd>
+<dt>January–March 2019</dt>
+<dd><strong>Neuron Annotation Intern</strong><br>Lichtman Lab, Harvard University
+<ul><li>I annotated axons and mitochondria in mouse neurons for three-dimensional reconstruction.</li></ul></dd>
+</dl>
+<h2>Selected research projects</h2>
+<ul><li><strong>Spatial gene expression.</strong> With <a href="https://doi.org/10.1101/2025.09.06.674654">TESSA</a>, we identify genes whose expression varies across tissue and along a cell trajectory. <a href="https://doi.org/10.1038/s41467-025-57117-w">STANCE</a> tests for spatial variation within individual cell types.</li>
+<li><strong>Cell–cell communication.</strong> Our <a href="https://doi.org/10.1093/bib/bbag477">review</a> examines the assumptions behind methods for inferring signaling between cells. In ongoing work on cccMap, we study where ligand–receptor activity is associated with complex traits.</li></ul>
+<h2>Selected presentations</h2>
+<ul class="talks">
+<li><strong>ICSA Applied Statistics Symposium</strong><span>Oral presentation · Arlington, VA · June 2026</span></li>
+<li><strong>ENAR 2026</strong><span>Oral presentation · Indianapolis, IN · March 2026</span></li>
+<li><strong>STATGEN 2025</strong><span>Oral presentation · Minneapolis, MN · May 2025</span></li>
+<li><strong>Department of Statistics and Probability, Michigan State University</strong><span>Student seminar · East Lansing, MI · March 2025</span></li>
+<li><strong>Cancer Biomarkers AI and Bioinformatics Workshop</strong><span>Poster · California Institute of Technology · August 2024</span></li>
+<li><strong>Dahshu Data Science Symposium</strong><span>Poster · Michigan State University · May 2024</span></li>
+</ul></main></div>
 <footer><div>© 2026 Yuesong Wu · Ph.D. in Statistics, Michigan State University</div></footer></body></html>
