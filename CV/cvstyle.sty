@@ -1,0 +1,39 @@
+% An independent reconstruction of the supplied CV's visual style.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{cvstyle}[2026/09/08 Academic CV layout]
+\RequirePackage[letterpaper,left=0.75in,right=0.75in,top=0.55in,bottom=0.65in]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern}
+\RequirePackage{microtype}
+\RequirePackage{enumitem}
+\RequirePackage{tabularx}
+\RequirePackage{needspace}
+\RequirePackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\urlstyle{tt}
+\newcommand{\cvheader}[3]{%
+  \begin{center}
+  {\LARGE\bfseries\MakeUppercase{#1}}\par\vspace{12pt}
+  #2\par\vspace{3pt}#3
+  \end{center}\vspace{2pt}}
+\newcommand{\contactsep}{\enspace$\diamond$\enspace}
+\newenvironment{cvsection}[1]{%
+  \par\addvspace{13pt}\Needspace{5\baselineskip}%
+  {\bfseries\MakeUppercase{#1}}\par\vspace{3pt}
+  \hrule height 0.4pt\relax\vspace{5pt}
+  \begin{list}{}{\setlength{\leftmargin}{1.5em}\setlength{\rightmargin}{0pt}%
+  \setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}}
+  \item\relax
+}{\end{list}}
+% A wrapping left column prevents long entries from colliding with dates.
+\newcommand{\cvrow}[2]{\par\noindent
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{1em}}r@{}}#1&#2\end{tabularx}\par}
+\newcommand{\cventry}[3]{\Needspace{3\baselineskip}\cvrow{\textbf{#1}}{#2}#3\par\vspace{6pt}}
+\newcommand{\cvsubheading}[1]{\par\addvspace{7pt}\Needspace{3\baselineskip}\textbf{#1}\par\vspace{3pt}}
+\newcommand{\cvpublication}[1]{\par #1\par\addvspace{6pt}}
+\newcommand{\cvlink}[2]{\href{#1}{[#2]}}
+\newlist{cvitems}{itemize}{2}
+\setlist[cvitems,1]{label=\textbullet,leftmargin=2em,topsep=6pt,itemsep=5pt,parsep=0pt}
+\setlist[cvitems,2]{label=--,leftmargin=2em,topsep=4pt,itemsep=4pt,parsep=0pt}
